@@ -1,0 +1,6 @@
+{
+  "name": "Cinematic Video Editor Portfolio",
+  "description": "An ultra-premium, minimalist cinematic video editor portfolio with golden ambient reflections.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
